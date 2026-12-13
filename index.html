@@ -221,20 +221,7 @@
     .roster-monogram { display: none; color: #d9c1ff; font-family: "Barlow Condensed", sans-serif; font-size: 4.5rem; font-weight: 900; text-shadow: 0 0 30px rgba(164,106,255,.55); }
     .roster-emblem-wrap.image-missing .roster-monogram { display: block; }
 
-    .pro-player-section{display:grid;grid-template-columns:minmax(0,.72fr) minmax(280px,1.28fr);align-items:center;gap:24px;margin-top:22px}
-    .pro-player-heading h3{margin:8px 0 6px;font-family:"Barlow Condensed",sans-serif;font-size:2rem;font-weight:900;line-height:.95;text-transform:uppercase}
-    .pro-player-heading p{max-width:390px;margin:0;color:var(--muted);font-size:.82rem;line-height:1.75}
-    .pro-player-card{position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:150px;padding:24px 28px;overflow:hidden;border:1px solid rgba(192,147,255,.38);border-radius:17px;background:radial-gradient(ellipse at 100% 0%,rgba(162,103,255,.22),transparent 48%),linear-gradient(120deg,rgba(39,25,59,.98),rgba(14,9,22,.98) 74%);box-shadow:0 18px 48px rgba(0,0,0,.24),inset 0 0 28px rgba(166,108,255,.045);transition:transform .24s var(--ease),border-color .24s,box-shadow .24s}
-    .pro-player-card:hover{transform:translateY(-5px);border-color:rgba(210,179,255,.72);box-shadow:0 24px 58px rgba(0,0,0,.32),0 0 30px rgba(136,75,211,.15)}
-    .pro-player-card:after{position:absolute;right:74px;bottom:-105px;width:210px;height:210px;border:1px solid rgba(196,154,255,.15);border-radius:50%;content:"";box-shadow:0 0 0 24px rgba(196,154,255,.025),0 0 0 48px rgba(196,154,255,.018);pointer-events:none}
-    .pro-player-details,.pro-player-mark{position:relative;z-index:1}
-    .pro-player-label{display:inline-flex;align-items:center;gap:8px;color:#d7c0fa;font-size:.58rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase}
-    .pro-player-label:before{width:7px;height:7px;border-radius:50%;content:"";background:var(--purple-bright);box-shadow:0 0 12px var(--purple-bright)}
-    .pro-player-card h3{margin:8px 0 3px;color:transparent;background:linear-gradient(100deg,#fff 10%,#d8c0ff 55%,#a875ee);-webkit-background-clip:text;background-clip:text;font-family:"Barlow Condensed",sans-serif;font-size:clamp(3rem,6vw,4.4rem);font-weight:900;line-height:.85;letter-spacing:.02em;text-transform:uppercase}
-    .pro-player-subtitle{color:var(--muted);font-size:.62rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
-    .pro-player-mark{display:grid;width:82px;height:82px;flex:0 0 82px;place-items:center;border:1px solid rgba(211,180,255,.28);border-radius:20px;background:linear-gradient(145deg,rgba(177,126,255,.2),rgba(69,35,105,.2));color:#eadcff;font-family:"Barlow Condensed",sans-serif;font-size:2.15rem;font-weight:900;letter-spacing:-.04em;box-shadow:0 0 28px rgba(155,95,239,.14),inset 0 0 20px rgba(211,181,255,.07)}
-
-    /* Leadership */
+/* Leadership */
     .leadership-section { background: linear-gradient(180deg, transparent, rgba(84,48,130,.075), transparent); }
     .founder-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 16px; }
     .leader-card {
@@ -258,14 +245,18 @@
     .leader-card h3 { margin: 4px 0 0; font-family: "Barlow Condensed", sans-serif; font-size: 2.45rem; font-weight: 800; line-height: .95; letter-spacing: .015em; text-transform: uppercase; overflow-wrap: anywhere; }
     .leader-foot { position: relative; z-index: 1; display: flex; justify-content: space-between; gap: 10px; padding-top: 14px; border-top: 1px solid rgba(197,164,255,.14); color: #857494; font-size: .54rem; font-weight: 900; letter-spacing: .17em; }
     .co-owner-area {
-      position: relative; display: grid; grid-template-columns: 1fr minmax(280px, .78fr); align-items: center; gap: 28px;
+      position: relative; display: grid; grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr); align-items: center; gap: 28px;
       margin-top: 36px; padding: clamp(25px, 4vw, 38px); overflow: hidden;
       border: 1px solid rgba(190,145,255,.37); border-radius: 20px;
       background: radial-gradient(ellipse at 5% 0%, rgba(140,82,211,.18), transparent 45%), linear-gradient(110deg, rgba(35,22,54,.98), rgba(15,10,24,.98) 75%);
       box-shadow: 0 20px 60px rgba(0,0,0,.22);
     }
     .co-owner-area::after { position: absolute; top: -155px; right: -90px; width: 270px; height: 270px; border: 1px solid rgba(196,154,255,.16); border-radius: 50%; content: ""; box-shadow: 0 0 0 28px rgba(196,154,255,.025), 0 0 0 56px rgba(196,154,255,.018); pointer-events: none; }
-    .co-owner-intro, .co-owner-card { position: relative; z-index: 1; }
+    .co-owner-intro, .co-owner-list { position: relative; z-index: 1; }
+    .co-owner-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; min-width: 0; }
+    .co-owner-card-placeholder { border-style: dashed; border-color: rgba(197,164,255,.38); background: linear-gradient(145deg, rgba(166,108,255,.09), rgba(8,5,15,.52)); }
+    .co-owner-card-placeholder h4 { font-size: clamp(1.45rem, 2vw, 1.9rem); }
+    .co-owner-card-placeholder .role { color: #d5baff; }
     .co-owner-intro h3 { margin: 7px 0 9px; font-family: "Barlow Condensed", sans-serif; font-size: clamp(2.3rem, 4vw, 3.3rem); font-weight: 900; line-height: .9; text-transform: uppercase; }
     .co-owner-intro p { max-width: 470px; margin: 0; color: var(--muted); font-size: .87rem; line-height: 1.8; }
     .co-owner-card { display: flex; align-items: center; gap: 18px; padding: 19px; border: 1px solid rgba(197,164,255,.27); border-radius: 15px; background: rgba(8,5,15,.52); box-shadow: inset 0 0 26px rgba(166,108,255,.045); }
@@ -360,10 +351,8 @@
       .hero-note { justify-content: center; margin-top: 26px; }
       .hero-visual { width: min(100%, 610px); margin-inline: auto; }
       .visual-frame { transform: none; }
-      .hero-banner, .visual-fallback { aspect-ratio: 1.45 / 1; }
-      .pro-player-section { grid-template-columns: 1fr; gap: 16px; }
-      .pro-player-heading p { max-width: 520px; }
-      .roster-panel { grid-template-columns: 1fr; }
+      .hero-banner, .visual-fallback { aspect-ratio: 3 / 1; }
+.roster-panel { grid-template-columns: 1fr; }
       .roster-emblem-wrap { min-height: 140px; border-top: 1px solid var(--line); border-left: 0; }
       .roster-emblem { width: 116px; height: 116px; }
       .section-heading { display: block; }
@@ -383,20 +372,19 @@
       .hero-description { font-size: .88rem; }
       .hero-actions { flex-direction: column; align-items: stretch; }
       .hero-actions .button { width: 100%; }
-      .hero-banner, .visual-fallback { aspect-ratio: 1.2 / 1; }
+      .hero-banner, .visual-fallback { aspect-ratio: 3 / 1; }
       .visual-caption { right: 20px; bottom: 20px; left: 20px; }
       .visual-caption strong { font-size: 1.55rem; }
       .ticker-track { justify-content: flex-start; gap: 20px; font-size: .86rem; }
       .section-heading h2 { font-size: 3.25rem; }
-      .pro-player-card { min-height: 132px; padding: 21px; }
-      .pro-player-mark { width: 66px; height: 66px; flex-basis: 66px; border-radius: 16px; font-size: 1.8rem; }
-      .roster-panel { padding: 25px 22px; }
+.roster-panel { padding: 25px 22px; }
       .roster-copy h3 { font-size: 2.55rem; }
       .founder-grid { grid-template-columns: 1fr; }
       .leader-card { min-height: 225px; padding: 21px; }
       .leader-main { margin: 30px 0 25px; }
       .leader-card h3 { font-size: 2.35rem; }
       .co-owner-area { padding: 24px 20px; }
+      .co-owner-list { grid-template-columns: 1fr; }
       .co-owner-card { gap: 14px; padding: 14px; }
       .co-owner-card .avatar { width: 70px; height: 70px; flex-basis: 70px; }
       .co-owner-card .avatar img { width: 58px; height: 58px; }
@@ -492,29 +480,7 @@
           <span class="roster-monogram" aria-hidden="true">A</span>
         </div>
       </div>
-      <div class="pro-player-section reveal" aria-label="AGONYHQ pro player">
-        <div class="pro-player-heading">
-          <div class="eyebrow">Representing AGONYHQ</div>
-          <h3>Pro player.</h3>
-          <p>Meet one of the players on the AGONYHQ roster.</p>
-        </div>
-        <article class="pro-player-card" aria-label="AGONYHQ pro player ixyi">
-          <div class="pro-player-details">
-            <span class="pro-player-label">Official roster · Pro</span>
-            <h3>ixyi</h3>
-            <span class="pro-player-subtitle">AGONYHQ player</span>
-          </div>
-          <div class="pro-player-mark" aria-hidden="true">IX</div>
-        </article>
-         <article class="pro-player-card" aria-label="AGONYHQ pro player ixyi">
-          <div class="pro-player-details">
-            <span class="pro-player-label">Official roster · Pro</span>
-            <h3>ixyi</h3>
-            <span class="pro-player-subtitle">AGONYHQ player</span>
-          </div>
-          <div class="pro-player-mark" aria-hidden="true">IX</div>
-        </article>
-      </div>
+      
     </section>
 
     <section class="section leadership-section" id="leadership" aria-labelledby="leadership-title">
@@ -552,14 +518,16 @@
             <h3 id="co-owner-title">Co-owners<span class="gradient-text">.</span></h3>
             <p>A dedicated space for AGONYHQ's co-owner leadership, distinct from the founding team.</p>
           </div>
-          <article class="co-owner-card">
-            <div class="avatar"><img src="logo.webp" alt="" data-fallback><span class="avatar-fallback" aria-hidden="true">P</span></div>
-            <div><div class="role">Co-owner</div><h4>pxlar</h4><span class="card-index">AGONYHQ · EST. 2026</span></div>
-          </article>
-          <article class="co-owner-card">
-            <div class="avatar"><img src="logo.webp" alt="" data-fallback><span class="avatar-fallback" aria-hidden="true">P</span></div>
-            <div><div class="role">Co-owner</div><h4>pxlar</h4><span class="card-index">AGONYHQ · EST. 2026</span></div>
-          </article>
+          <div class="co-owner-list" aria-label="Co-owner profiles">
+            <article class="co-owner-card">
+              <div class="avatar"><img src="logo.webp" alt="" data-fallback><span class="avatar-fallback" aria-hidden="true">P</span></div>
+              <div><div class="role">Co-owner</div><h4>pxlar</h4><span class="card-index">AGONYHQ · EST. 2026</span></div>
+            </article>
+            <article class="co-owner-card co-owner-card-placeholder" aria-label="Additional co-owner profile to be announced">
+              <div class="avatar"><img src="logo.webp" alt="" data-fallback><span class="avatar-fallback" aria-hidden="true">K</span></div>
+              <div><div class="role">Co-owner</div><h4>kize</h4><span class="card-index">AGONYHQ · EST. 2026</span></div>
+            </article>
+          </div>
         </aside>
       </div>
     </section>
